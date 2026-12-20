@@ -1,0 +1,12 @@
+# Generated Excel files
+*.xlsx
+
+# Compiled Go binaries
+zktologic
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
