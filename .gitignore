@@ -1,6 +1,9 @@
 # Generated Excel files
 *.xlsx
 
+# Ignore .dat files
+*.dat
+
 # Compiled Go binaries
 zktologic
 *.exe
